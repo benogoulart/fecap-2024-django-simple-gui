@@ -24,32 +24,36 @@
 
 ## Sobre
 
-Projeto Django de aula (`simple_gui_project`) importado do Replit.
+Projeto Django de aula (`simple_gui_project`) importado do Replit. Estrutura organizada na raiz do repositorio.
 
 ## Tecnologias
 
 | Tecnologia | Detalhe |
 |---|---|
 | Python (Django) | Linguagem/stack principal |
-| FECAP - Tecnico em Informatica | Instituição / disciplina |
+| FECAP - Tecnico em Informatica | Instituicao / disciplina |
 | 2024 | Ano |
 
 ## Como executar
 
 ```bash
-cd simple_gui_project && pip install django && python manage.py runserver
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
 ```
 
 ## Estrutura
 
-Projeto Django em `simple_gui_project/`.
+- `manage.py` / `simple_gui_project/` / `simple_gui_app/` - app Django
+- `static/` / `assets/` - arquivos estaticos
+- `pyproject.toml` / `poetry.lock` - dependencias (Replit)
 
 ## Contexto
 
 - **Instituição:** FECAP - Tecnico em Informatica
 - **Ano:** 2024
-- **Tipo:** Projeto escolar / exercício
-- **Repositório original:** `django`
+- **Tipo:** Projeto escolar / exercicio
+- **Repositório original:** `django` (importado do Replit)
 
 ## Licença
 
